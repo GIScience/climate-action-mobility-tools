@@ -13,7 +13,7 @@ Currently this library provides two main features:
 ## Installation
 Add this library to your poetry project by using
 ```shell
-poetry add git+ssh://git@gitlab.heigit.org:2022/climate-action/utilities/mobility-tools.git#1.0.3
+poetry add git+ssh://git@gitlab.heigit.org:2022/climate-action/utilities/mobility-tools.git#4.0.0
 ```
 
 ## Usage
