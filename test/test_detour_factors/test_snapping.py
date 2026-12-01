@@ -38,7 +38,7 @@ def test_snap_batched_records(small_ors_snapping_response, default_ors_settings)
     with responses.RequestsMock() as rsps:
         rsps.add(
             method='POST',
-            url='http://localhost:8080/ors/v2/snap/foot-walking',
+            url='http://localhost:8080/openrouteservice/v2/snap/foot-walking',
             json={'locations': [None, small_ors_snapping_response[1]['locations'][0]]},
         )
 

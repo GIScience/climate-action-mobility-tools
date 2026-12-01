@@ -13,7 +13,7 @@ from mobility_tools.slope.pmtiles_utils import BoundingBox
 
 @pytest.fixture
 def default_ors_settings() -> ORSSettings:
-    return ORSSettings(ors_base_url='http://localhost:8080/ors', ors_api_key='test-key')
+    return ORSSettings(ors_base_url='http://localhost:8080', ors_api_key='test-key')
 
 
 @pytest.fixture

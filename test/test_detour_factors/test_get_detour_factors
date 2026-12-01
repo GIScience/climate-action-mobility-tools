@@ -19,7 +19,7 @@ interactions:
       User-Agent:
       - python-requests/2.32.5
     method: POST
-    uri: http://localhost:8080/ors/v2/snap/foot-walking
+    uri: http://localhost:8080/openrouteservice/v2/snap/foot-walking
   response:
     body:
       string: "{\"locations\":[{\"location\":[8.678131,49.408806],\"name\":\"Vangerowstra\xDFe\",\"snapped_distance\":26.27},{\"location\":[8.679269,49.40971],\"snapped_distance\":32.19},{\"location\":[8.6764,49.408768],\"name\":\"Vangerowstra\xDFe\",\"snapped_distance\":0.85},{\"location\":[8.672939,49.408969],\"snapped_distance\":18.96},{\"location\":[8.674716,49.408951],\"name\":\"Karl-Metz-Stra\xDFe\",\"snapped_distance\":3.35},{\"location\":[8.672627,49.409727],\"snapped_distance\":52.86},{\"location\":[8.675953,49.409729],\"snapped_distance\":9.28},{\"location\":[8.677647,49.409741],\"name\":\"Iqbal-Ufer,
@@ -102,7 +102,7 @@ interactions:
       User-Agent:
       - ORSClientPython.v2.2.2
     method: POST
-    uri: http://localhost:8080/ors/v2/directions/foot-walking/geojson
+    uri: http://localhost:8080/openrouteservice/v2/directions/foot-walking/geojson
   response:
     body:
       string: "{\"type\":\"FeatureCollection\",\"bbox\":[8.671252,49.407934,8.684437,49.41173],\"features\":[{\"bbox\":[8.671252,49.407934,8.684437,49.41173],\"type\":\"Feature\",\"properties\":{\"segments\":[{\"distance\":131.2,\"duration\":94.5,\"steps\":[{\"distance\":88.3,\"duration\":63.6,\"type\":11,\"instruction\":\"Head
@@ -518,7 +518,7 @@ interactions:
       User-Agent:
       - ORSClientPython.v2.2.2
     method: POST
-    uri: http://localhost:8080/ors/v2/directions/foot-walking/geojson
+    uri: http://localhost:8080/openrouteservice/v2/directions/foot-walking/geojson
   response:
     body:
       string: "{\"type\":\"FeatureCollection\",\"bbox\":[8.67319,49.408875,8.67864,49.41173],\"features\":[{\"bbox\":[8.67319,49.408875,8.67864,49.41173],\"type\":\"Feature\",\"properties\":{\"segments\":[{\"distance\":495.3,\"duration\":356.6,\"steps\":[{\"distance\":209.6,\"duration\":150.9,\"type\":11,\"instruction\":\"Head

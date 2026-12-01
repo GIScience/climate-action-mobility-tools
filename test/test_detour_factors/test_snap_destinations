@@ -15,7 +15,7 @@ interactions:
       User-Agent:
       - python-requests/2.32.3
     method: POST
-    uri: http://localhost:8080/ors/v2/snap/foot-walking
+    uri: http://localhost:8080/openrouteservice/v2/snap/foot-walking
   response:
     body:
       string: "{\"locations\":[{\"location\":[8.773085,49.376161],\"name\":\"Schulstra\xDFe\",\"snapped_distance\":122.49}],\"metadata\":{\"attribution\":\"openrouteservice.org,
@@ -54,7 +54,7 @@ interactions:
       User-Agent:
       - python-requests/2.32.3
     method: POST
-    uri: http://localhost:8080/ors/v2/snap/foot-walking
+    uri: http://localhost:8080/openrouteservice/v2/snap/foot-walking
   response:
     body:
       string: '{"locations":[null],"metadata":{"attribution":"openrouteservice.org,

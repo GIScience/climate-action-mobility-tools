@@ -17,7 +17,7 @@ interactions:
       User-Agent:
       - python-requests/2.32.3
     method: POST
-    uri: http://localhost:8080/ors/v2/snap/foot-walking
+    uri: http://localhost:8080/openrouteservice/v2/snap/foot-walking
   response:
     body:
       string: "{\n    \"error\": \"Access to this API has been disallowed\"\n}"

@@ -42,7 +42,9 @@ def snap_batched_records(
         locations = [[round(x, 5), round(y, 5)] for x, y in zip(batch.x, batch.y)]
         body = {'locations': locations, 'radius': snapping_radius}
 
-        call = request_session.post(f'{ors_settings.client._base_url}/v2/snap/{profile}', json=body, headers=headers)
+        call = request_session.post(
+            f'{ors_settings.client._base_url}/openrouteservice/v2/snap/{profile}', json=body, headers=headers
+        )
 
         call.raise_for_status()
         json_result = call.json()

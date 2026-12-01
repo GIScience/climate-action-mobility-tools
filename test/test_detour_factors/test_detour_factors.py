@@ -117,7 +117,7 @@ def test_ors_request(responses_mock: RequestsMock, default_ors_settings: ORSSett
     midpoint_bc2 = [0.6, 1.0]
     c = [1.0, 1.0]
     responses_mock.post(
-        'http://localhost:8080/ors/v2/directions/foot-walking/geojson',
+        'http://localhost:8080/openrouteservice/v2/directions/foot-walking/geojson',
         json={
             'features': [
                 {
@@ -143,7 +143,7 @@ def test_ors_request_route_not_found_first_link(responses_mock: RequestsMock, de
     c = [1.0, 1.0]
 
     responses_mock.post(
-        'http://localhost:8080/ors/v2/directions/foot-walking/geojson',
+        'http://localhost:8080/openrouteservice/v2/directions/foot-walking/geojson',
         match=[matchers.json_params_matcher({'coordinates': [a, b, c, a]})],
         status=404,
         json={
@@ -154,7 +154,7 @@ def test_ors_request_route_not_found_first_link(responses_mock: RequestsMock, de
         },
     )
     responses_mock.post(
-        'http://localhost:8080/ors/v2/directions/foot-walking/geojson',
+        'http://localhost:8080/openrouteservice/v2/directions/foot-walking/geojson',
         match=[matchers.json_params_matcher({'coordinates': [b, c, a]})],
         json={
             'features': [
@@ -181,7 +181,7 @@ def test_ors_request_route_not_found_middle_link(responses_mock: RequestsMock, d
     c = [1.0, 1.0]
 
     responses_mock.post(
-        'http://localhost:8080/ors/v2/directions/foot-walking/geojson',
+        'http://localhost:8080/openrouteservice/v2/directions/foot-walking/geojson',
         match=[matchers.json_params_matcher({'coordinates': [a, b, c, a]})],
         status=404,
         json={
@@ -192,7 +192,7 @@ def test_ors_request_route_not_found_middle_link(responses_mock: RequestsMock, d
         },
     )
     responses_mock.post(
-        'http://localhost:8080/ors/v2/directions/foot-walking/geojson',
+        'http://localhost:8080/openrouteservice/v2/directions/foot-walking/geojson',
         match=[matchers.json_params_matcher({'coordinates': [a, b]})],
         json={
             'features': [
@@ -207,7 +207,7 @@ def test_ors_request_route_not_found_middle_link(responses_mock: RequestsMock, d
         },
     )
     responses_mock.post(
-        'http://localhost:8080/ors/v2/directions/foot-walking/geojson',
+        'http://localhost:8080/openrouteservice/v2/directions/foot-walking/geojson',
         match=[matchers.json_params_matcher({'coordinates': [c, a]})],
         json={
             'features': [
@@ -234,7 +234,7 @@ def test_ors_request_route_not_found_last_link(responses_mock: RequestsMock, def
     c = [1.0, 1.0]
 
     responses_mock.post(
-        'http://localhost:8080/ors/v2/directions/foot-walking/geojson',
+        'http://localhost:8080/openrouteservice/v2/directions/foot-walking/geojson',
         match=[matchers.json_params_matcher({'coordinates': [a, b, c, a]})],
         status=404,
         json={
@@ -245,7 +245,7 @@ def test_ors_request_route_not_found_last_link(responses_mock: RequestsMock, def
         },
     )
     responses_mock.post(
-        'http://localhost:8080/ors/v2/directions/foot-walking/geojson',
+        'http://localhost:8080/openrouteservice/v2/directions/foot-walking/geojson',
         match=[matchers.json_params_matcher({'coordinates': [a, b]})],
         json={
             'features': [
@@ -260,7 +260,7 @@ def test_ors_request_route_not_found_last_link(responses_mock: RequestsMock, def
         },
     )
     responses_mock.post(
-        'http://localhost:8080/ors/v2/directions/foot-walking/geojson',
+        'http://localhost:8080/openrouteservice/v2/directions/foot-walking/geojson',
         match=[matchers.json_params_matcher({'coordinates': [c, a]})],
         status=404,
         json={

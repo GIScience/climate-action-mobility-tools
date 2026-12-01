@@ -19,7 +19,7 @@ interactions:
       User-Agent:
       - python-requests/2.32.5
     method: POST
-    uri: http://localhost:8080/ors/v2/snap/foot-walking
+    uri: http://localhost:8080/openrouteservice/v2/snap/foot-walking
   response:
     body:
       string: "{\"locations\":[{\"location\":[8.692441,49.418156],\"name\":\"Bergstra\xDFe\",\"snapped_distance\":43.96},{\"location\":[8.692342,49.416989],\"snapped_distance\":0.22},{\"location\":[8.690381,49.418226],\"name\":\"Lutherstra\xDFe\",\"snapped_distance\":18.17},{\"location\":[8.693087,49.418903],\"name\":\"Gustav-Kirchhoff-Stra\xDFe\",\"snapped_distance\":1.7},{\"location\":[8.690392,49.417184],\"snapped_distance\":15.74},{\"location\":[8.689776,49.416313],\"snapped_distance\":30.13},{\"location\":[8.691352,49.419144],\"name\":\"Kuno-Fischer-Stra\xDFe\",\"snapped_distance\":6.38}],\"metadata\":{\"attribution\":\"openrouteservice.org,
@@ -101,7 +101,7 @@ interactions:
       User-Agent:
       - ORSClientPython.v2.2.2
     method: POST
-    uri: http://localhost:8080/ors/v2/directions/foot-walking/geojson
+    uri: http://localhost:8080/openrouteservice/v2/directions/foot-walking/geojson
   response:
     body:
       string: "{\"type\":\"FeatureCollection\",\"bbox\":[8.687543,49.415779,8.695748,49.419743],\"features\":[{\"bbox\":[8.687543,49.415779,8.695748,49.419743],\"type\":\"Feature\",\"properties\":{\"segments\":[{\"distance\":137.4,\"duration\":99.0,\"steps\":[{\"distance\":56.0,\"duration\":40.3,\"type\":11,\"instruction\":\"Head
