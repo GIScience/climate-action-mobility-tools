@@ -5,7 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project mostly adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://gitlab.heigit.org/climate-action/utilities/mobility-tools/-/compare/4.0.0...main)
+## [Unreleased](https://gitlab.heigit.org/climate-action/utilities/mobility-tools/-/compare/4.1.0...main)
+
+
+## [4.1.0](https://gitlab.heigit.org/climate-action/utilities/mobility-tools/-/releases/4.1.0) 2026-12-03
+
+### Added
+- add log info to slope module
+- new `merge_slimilar_slopes` function to merge consecutive path segments with similar slopes into one segment
 
 ## [4.0.0](https://gitlab.heigit.org/climate-action/utilities/mobility-tools/-/releases/4.0.0) 2026-12-01
 

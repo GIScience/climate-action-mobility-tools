@@ -1,1 +1,2 @@
 from mobility_tools.slope.slope import get_paths_slopes as get_paths_slopes
+from mobility_tools.slope.slope import merge_similar_slopes as merge_similar_slopes
